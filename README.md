@@ -1,3 +1,5 @@
+
+
 LEAD
 =========
 
@@ -13,7 +15,7 @@ See COPYING for more information.
 INSTALL
 -------
 
-- Make sure Dolibarr (v >= 3.8) is already installed and configured on your server.
+- Make sure Dolibarr (v >= 5.0) is already installed and configured on your server.
 
 - In your Dolibarr installation directory, edit the htdocs/conf/conf.php file
 
